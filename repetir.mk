@@ -1,0 +1,3 @@
+REPETIR 5
+DECIR "Hola"
+FIN
