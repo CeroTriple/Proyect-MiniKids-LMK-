@@ -1,0 +1,5 @@
+# Ignorar archivos de compilación y dependencias
+/target/
+*.class
+*.log
+.DS_Store
